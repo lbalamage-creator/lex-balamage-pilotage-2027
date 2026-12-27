@@ -1,0 +1,11 @@
+{
+  "name": "LEX BALAMAGE - PILOTAGE 2027",
+  "short_name": "LEX 2027",
+  "description": "Application personnelle de pilotage 2027",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
