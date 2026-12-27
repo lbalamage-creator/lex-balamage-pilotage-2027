@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="LEX BALAMAGE - PILOTAGE 2027">
+<title>LEX BALAMAGE - PILOTAGE 2027</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+* { box-sizing: border-box; }
+html, body { margin:0; width:100%; height:100%; background:#101827; font-family:Arial,sans-serif; }
+body { display:flex; flex-direction:column; }
+header { padding:12px; background:#101827; color:white; font-weight:bold; display:flex; justify-content:space-between; align-items:center; }
+a { color:#101827; background:#f4c542; padding:9px 12px; border-radius:7px; text-decoration:none; font-size:12px; }
+main { flex:1; min-height:0; }
+iframe { width:100%; height:100%; border:0; background:white; }
+footer { color:#cbd5e1; background:#172235; padding:8px; text-align:center; font-size:11px; }
+</style>
+</head>
+<body>
+<header>
+<span>LEX BALAMAGE · 2027</span>
+<a href="https://script.google.com/macros/s/AKfycbwfFpz8cp1yV6Zytk6zB4NVV1b3OvQnl2sV8wOd0o5Nk6TvP2rb8aKkHkqRfZHxhJ_t/exec" target="_blank">Ouvrir séparément</a>
+</header>
+<main>
+<iframe src="https://script.google.com/macros/s/AKfycbwfFpz8cp1yV6Zytk6zB4NVV1b3OvQnl2sV8wOd0o5Nk6TvP2rb8aKkHkqRfZHxhJ_t/exec" title="LEX BALAMAGE PILOTAGE 2027"></iframe>
+</main>
+<footer>Application de pilotage personnel</footer>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
+</body>
+</html>
