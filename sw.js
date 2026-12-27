@@ -1,4 +1,3 @@
-
 const CACHE_NAME = "lex-balamage-v1";
 
 self.addEventListener("install", event => {
