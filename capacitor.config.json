@@ -1,0 +1,8 @@
+{
+  "appId": "com.lexbalamage.pilotage2027",
+  "appName": "LEX BALAMAGE - PILOTAGE 2027",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
