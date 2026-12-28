@@ -1,0 +1,16 @@
+{
+  "name": "lex-balamage-pilotage-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LEX BALAMAGE - PILOTAGE 2027",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html manifest.webmanifest sw.js www/"
+  },
+  "dependencies": {
+    "@capacitor/core": "9.2.1",
+    "@capacitor/android": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}
